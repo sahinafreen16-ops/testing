@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indragas - 0 Cost Franchise Opportunity | Premium Business</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #D32F2F;      /* Premium Red */
+            --dark-red: #871D1D;          /* Deep Maroon */
+            --gold: #FFD700;              /* Premium Gold */
+            --black: #0A0A0A;            /* Rich Black */
+            --white: #ffffff;
+            --light-bg: #F4F4F4;
+            --text-grey: #555555;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        html { scroll-behavior: smooth; }
+        
+        body {
+            background-color: var(--white);
+            color: var(--black);
+            overflow-x: hidden;
+        }
+        
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 900;
+            color: var(--primary-red);
+            letter-spacing: 1px;
+        }
+        
+        .logo span { color: var(--black); }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--black);
+            font-weight: 600;
+            margin: 0 15px;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+        
+        .nav-links a:hover { color: var(--primary-red); }
+        
+        /* Hero Section - Indragas Original Image Background */
+        .hero {
+            background: linear-gradient(rgba(135, 29, 29, 0.75), rgba(10, 10, 10, 0.7)), url('https://z-cdn-media.chatglm.cn/files/e0623d35-8546-4455-ab93-0dedf27a21e1.jpg?auth_key=1887517128-e320ccdb6a4b4d0ea9db871a8337491a-0-6098feb4939422f39208b9cf61126ca9') center/cover no-repeat;
+            min-height: 90vh;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 650px;
+        }
+        
+        .hero-tag {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--gold);
+            padding: 8px 20px;
+            border-radius: 30px;
+            color: var(--gold);
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        
+        .hero h1 span { color: var(--primary-red); }
+        
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 35px;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn-primary {
+            background: var(--primary-red);
+            color: var(--white);
+            padding: 16px 40px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+            box-shadow: 0 8px 20px rgba(211, 47, 47, 0.5);
+        }
+        
+        .btn-primary:hover {
+            background: var(--dark-red);
+            transform: translateY(-3px);
+        }
+        
+        /* Stats Bar */
+        .stats-bar {
+            background: var(--primary-red);
+            display: flex;
+            justify-content: space-around;
+            padding: 30px 8%;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+        
+        .stat-item h2 {
+            color: var(--gold);
+            font-size: 36px;
+            font-weight: 800;
+        }
+        
+        .stat-item p {
+            color: var(--white);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Why Choose Us Section */
+        .features {
+            padding: 100px 8%;
+            background: var(--light-bg);
+            text-align: center;
+        }
+        
+        .section-header {
+            margin-bottom: 60px;
+        }
+        
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: var(--black);
+        }
+        
+        .section-header h2 span { color: var(--primary-red); }
+        
+        .section-header p {
+            color: var(--text-grey);
+            margin-top: 15px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: left;
+            border-bottom: 4px solid transparent;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-bottom: 4px solid var(--primary-red);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .feature-card i {
+            font-size: 40px;
+            color: var(--primary-red);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--black);
+        }
+        
+        .feature-card p {
+            color: var(--text-grey);
+            line-height: 1.6;
+        }
+        
+        /* How It Works */
+        .process {
+            padding: 100px 8%;
+            background: var(--white);
+            text-align: center;
+        }
+        
+        .step-card {
+            position: relative;
+            padding: 40px 20px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-red);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 auto 20px auto;
+            box-shadow: 0 0 0 5px rgba(211, 47, 47, 0.2);
+        }
+        
+        /* Contact Section - Indragas Original Image Background */
+        .contact {
+            background: linear-gradient(rgba(211, 47, 47, 0.85), rgba(135, 29, 29, 0.8)), url('https://z-cdn-media.chatglm.cn/files/e0623d35-8546-4455-ab93-0dedf27a21e1.jpg?auth_key=1887517128-e320ccdb6a4b4d0ea9db871a8337491a-0-6098feb4939422f39208b9cf61126ca9') center/cover no-repeat;
+            padding: 100px 8%;
+            text-align: center;
+            color: var(--white);
+            background-attachment: fixed; /* Parallax Premium Effect */
+        }
+        
+        .contact h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        
+        .contact p {
+            margin-bottom: 40px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        
+        .whatsapp-btn {
+            background: #25D366;
+            color: var(--white);
+            padding: 18px 50px;
+            border: none;
+            border-radius: 5px;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            transition: 0.3s;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: scale(1.05);
+        }
+        
+        /* Floating WhatsApp */
+        .float-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: var(--white);
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+            z-index: 999;
+            text-decoration: none;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 40px 8%;
+            text-align: center;
+        }
+        
+        footer p { color: #888; font-size: 14px; }
+        footer .logo { margin-bottom: 15px; display: block; }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 36px; }
+            .hero { min-height: 70vh; }
+            .nav-links { display: none; }
+            .section-header h2, .contact h2 { font-size: 28px; }
+            .contact { background-attachment: scroll; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">INDRA<span>GAS</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#why">Why Choose Us</a>
+            <a href="#process">How it Works</a>
+            <a href="#contact">Apply Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">🚀 India's Fastest Growing Franchise</span>
+            <h1>Build Your Own Empire With <span>Indragas</span> Zero Cost Franchise</h1>
+            <p>No franchise fee, no royalty. Join Indragas today and start your own premium business with zero investment. Get full marketing and product support from India's most trusted brand.</p>
+            <div class="btn-group">
+                <a href="#contact" class="btn-primary">Apply For Franchise <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="stat-item">
+            <h2>0 ₹</h2>
+            <p>Franchise Cost</p>
+        </div>
+        <div class="stat-item">
+            <h2>50,000+</h2>
+            <p>Business Partners</p>
+        </div>
+        <div class="stat-item">
+            <h2>50+</h2>
+            <p>Cities Covered</p>
+        </div>
+        <div class="stat-item">
+            <h2>100%</h2>
+            <p>Support System</p>
+        </div>
+    </section>
+
+    <!-- Features / Why Choose Us -->
+    <section class="features" id="why">
+        <div class="section-header">
+            <h2>Why Choose <span>Indragas?</span></h2>
+            <p>We provide top-notch business opportunities designed for growth, high returns, and zero risk.</p>
+        </div>
+        <div class="grid-3">
+            <div class="feature-card">
+                <i class="fas fa-rupee-sign"></i>
+                <h3>Zero Investment Model</h3>
+                <p>Start your business without paying any heavy franchise fees. Only invest in stock as per your requirement.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>High Profit Margin</h3>
+                <p>Enjoy the highest profit margins in the industry. Direct supply means more savings and more profit for you.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Premium Brand Support</h3>
+                <p>Get complete marketing, promotional, and operational support. We help you grow your business faster.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process / How it Works -->
+    <section class="process" id="process">
+        <div class="section-header">
+            <h2>How To <span>Get Started?</span></h2>
+            <p>Start your franchise in just 3 simple steps.</p>
+        </div>
+        <div class="grid-3">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>Contact Us</h3>
+                <p>Click on the WhatsApp button and send us a message that you want to apply for the franchise.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>Verification</h3>
+                <p>Our team will guide you about the business model, verify your details, and help you finalize the location.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>Start Earning</h3>
+                <p>Once approved, get your stock delivered and start selling with premium brand support from day one!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="contact" id="contact">
+        <h2>Don't Wait! Grab This <span style="color: var(--gold);">Golden Opportunity</span></h2>
+        <p>Limited slots available in your city. Apply now before your area is taken by someone else.</p>
+        
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/919831030625?text=Hello%20Indragas,%20I%20am%20interested%20in%20the%20Zero%20Cost%20Franchise%20model.%20Please%20share%20more%20details." target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i> Apply Now on WhatsApp
+        </a>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919831030625?text=Hello%20Indragas,%20I%20want%20to%20know%20about%20the%20franchise." target="_blank" class="float-wa">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">INDRA<span style="color: var(--primary-red);">GAS</span></div>
+        <p>&copy; 2024 Indragas. All Rights Reserved. | Made with Premium Business Standards.</p>
+    </footer>
+
+</body>
+</html>
